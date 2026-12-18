@@ -31,4 +31,3 @@ Agency · Curiosity · AI tooling · Building ·
 
 ---
 
-*Built by someone who pays attention.*

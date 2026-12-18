@@ -1,7 +1,7 @@
 # Lucas Dickey
 
 **Member of Technical Staff @ Anthropic**  
-Tinkerer · Product builder · Dad
+Tinkerer · Product builder · Product eval
 
 [![X](https://img.shields.io/badge/X-@Lucasdickey-black)](https://x.com/Lucasdickey)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-lucasdickey-0A66C2)](https://www.linkedin.com/in/lucasdickey)
@@ -27,7 +27,7 @@ Finds the fastest path that actually works. Comfortable moving between product, 
 
 ## Interests
 
-Agency · Curiosity · AI tooling · Building · Family · The occasional well-executed hack
+Agency · Curiosity · AI tooling · Building ·
 
 ---
 
